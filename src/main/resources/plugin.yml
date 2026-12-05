@@ -1,0 +1,26 @@
+name: BestSpectator
+version: 1.0.0
+main: io.github.b0nlock.bestspectator.BestSpectatorPlugin
+api-version: '1.21.11'
+description: A Paper plugin for Minecraft 1.21.11.
+softdepend:
+  - packetevents
+commands:
+  observe:
+    description: Toggle inventory synchronization during observation.
+    usage: /observe [on|off]
+    permission: bestspectator.observe
+  spectate:
+    description: Observe a player, assign another observer, or stop the current observation.
+    usage: /spectate [player [observer]]
+    permission: bestspectator.observe
+permissions:
+  bestspectator.observe:
+    description: Allows using the observe command.
+    default: op
+  bestspectator.observe.others:
+    description: Allows observing other players.
+    default: op
+  bestspectator.observe.assign:
+    description: Allows assigning another online player to observe a target.
+    default: op
